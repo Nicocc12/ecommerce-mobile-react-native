@@ -1,50 +1,26 @@
-# Welcome to your Expo app 👋
+E-commerce Mobile App (Frávega Replica) - React Native 📱
+Este proyecto es una réplica funcional de una aplicación de comercio electrónico, desarrollada con el objetivo de practicar el desarrollo de interfaces móviles modernas y la navegación compleja en React Native.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+🚀 Funcionalidades
 
-## Get started
+Autenticación: Prototipo funcional con Login de usuarios.
+Navegación: Menú lateral (Drawer) y navegación por categorías de productos.
+Catálogo: Visualización dinámica de productos (Smart TVs, Celulares, Audio).
+Diseño UI: Interfaz optimizada para una experiencia de usuario móvil fluida.
 
-1. Install dependencies
+🛠️ Tecnologías
 
-   ```bash
-   npm install
-   ```
+Framework: React Native.
+Estilos: Componentes responsivos.
+Herramientas: Git para el control de versiones.
 
-2. Start the app
+📸 Vista Previa
 
-   ```bash
-   npx expo start
-   ```
+![WhatsApp Image 2026-02-12 at 20 08 31](https://github.com/user-attachments/assets/6a8d37b3-1c56-442d-8a2d-5cc4c38a6a85)
+![WhatsApp Image 2026-02-12 at 20 08 33](https://github.com/user-attachments/assets/06a25caa-a71d-47ce-ad24-1cb08a0924be)
+![WhatsApp Image 2026-02-12 at 20 08 37](https://github.com/user-attachments/assets/09cf9a3c-b3eb-42c2-860c-4f0f93e8f806)
+![WhatsApp Image 2026-02-12 at 20 08 24](https://github.com/user-attachments/assets/9ed45e6c-67c8-46d4-b11a-ec97aae1dbf0)
+![WhatsApp Image 2026-02-12 at 20 08 27](https://github.com/user-attachments/assets/6d9b0fcb-3715-43e8-97fa-c79044bc04bd)
+![WhatsApp Image 2026-02-12 at 20 08 29](https://github.com/user-attachments/assets/eb4d4af6-6100-4610-b492-90570c01f419)
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Desarrollado por Nicolás Chiesa.
